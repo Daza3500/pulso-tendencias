@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T11:30:14.234637+00:00",
+ "updated": "2026-12-06T19:59:10.836418+00:00",
  "items": [
   {
    "title": "GTA 6 Without Breaking Any Laws!",
    "source": "yt",
-   "meta": "MrBeast Gaming - 18.971.822 vistas",
-   "label": "1.025.383 vistas/h",
+   "meta": "MrBeast Gaming - 28.286.258 vistas",
+   "label": "1.048.238 vistas/h",
    "url": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
    "heat": 100
   },
@@ -52,18 +52,10 @@
   {
    "title": "Marvel’s Iron Man | Official Reveal Trailer",
    "source": "yt",
-   "meta": "Marvel Entertainment - 19.568.504 vistas",
-   "label": "289.902 vistas/h",
+   "meta": "Marvel Entertainment - 19.842.798 vistas",
+   "label": "261.149 vistas/h",
    "url": "https://www.youtube.com/watch?v=qb2ngsLuFd8",
-   "heat": 28
-  },
-  {
-   "title": "Spider-Man: Beyond the Spider-Verse - Official Location Found Teaser Trailer (2027)",
-   "source": "yt",
-   "meta": "IGN - 7.600.890 vistas",
-   "label": "213.995 vistas/h",
-   "url": "https://www.youtube.com/watch?v=jvnKh_znwuE",
-   "heat": 21
+   "heat": 25
   },
   {
    "title": "Manuel José García Caparrós",
@@ -82,6 +74,22 @@
    "heat": 11
   },
   {
+   "title": "Anuel AA ft De la Rose - SEXO NAMA ( Video Oficial ) | R.H.L.M 2 👹🌹",
+   "source": "yt",
+   "meta": "Anuel AA - 8.111.997 vistas",
+   "label": "88.807 vistas/h",
+   "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
+   "heat": 8
+  },
+  {
+   "title": "Hudson | New Hero Gameplay Trailer | Overwatch",
+   "source": "yt",
+   "meta": "PlayOverwatch - 1.310.278 vistas",
+   "label": "84.663 vistas/h",
+   "url": "https://www.youtube.com/watch?v=XfKANGcZTtw",
+   "heat": 8
+  },
+  {
    "title": "Nidal Malik Hasan",
    "source": "wk",
    "meta": "5.715 visitas en un día",
@@ -90,74 +98,66 @@
    "heat": 8
   },
   {
-   "title": "Anuel AA ft De la Rose - SEXO NAMA ( Video Oficial ) | R.H.L.M 2 👹🌹",
-   "source": "yt",
-   "meta": "Anuel AA - 5.738.023 vistas",
-   "label": "69.248 vistas/h",
-   "url": "https://www.youtube.com/watch?v=4lbiJey7BDU",
-   "heat": 7
-  },
-  {
    "title": "LNMLDM - Hades66 (Official Video)",
    "source": "yt",
-   "meta": "Hades 66 - 3.030.633 vistas",
-   "label": "49.276 vistas/h",
+   "meta": "Hades 66 - 3.345.167 vistas",
+   "label": "47.798 vistas/h",
    "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
    "heat": 5
   },
   {
-   "title": "REACCIONANDO AL EVENTO FINAL DE FORTNITE - TheGrefg",
-   "source": "yt",
-   "meta": "TheGrefg - 756.396 vistas",
-   "label": "49.647 vistas/h",
-   "url": "https://www.youtube.com/watch?v=D63B2bgrplI",
-   "heat": 5
-  },
-  {
-   "title": "BEBO TODO EL OCÉANO | Drink The Ocean",
-   "source": "yt",
-   "meta": "Iker Unzu - 797.596 vistas",
-   "label": "39.869 vistas/h",
-   "url": "https://www.youtube.com/watch?v=ie0Y6AQml4c",
-   "heat": 4
-  },
-  {
-   "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Tráiler Teaser (2027)",
-   "source": "yt",
-   "meta": "ONE Media Español - 1.058.685 vistas",
-   "label": "27.693 vistas/h",
-   "url": "https://www.youtube.com/watch?v=gY3f6E82aw4",
-   "heat": 3
-  },
-  {
-   "title": "MKOI vs T1 | MKOI vs KC | MKOI vs G2 | NUEVOS FICHAJES | NUEVOS EQUIPOS | JUEGA FAKER",
-   "source": "yt",
-   "meta": "IbaiExtra - 473.850 vistas",
-   "label": "31.771 vistas/h",
-   "url": "https://www.youtube.com/watch?v=LeIH7wW4Abs",
-   "heat": 3
-  },
-  {
    "title": "Jugamos Among Us Extremo en La Vida Real!",
    "source": "yt",
-   "meta": "BagBoyz Two - 378.709 vistas",
-   "label": "26.124 vistas/h",
+   "meta": "BagBoyz Two - 700.435 vistas",
+   "label": "30.482 vistas/h",
    "url": "https://www.youtube.com/watch?v=MhXOPUX0Zpk",
    "heat": 3
   },
   {
+   "title": "BEBO TODO EL OCÉANO | Drink The Ocean",
+   "source": "yt",
+   "meta": "Iker Unzu - 983.262 vistas",
+   "label": "34.515 vistas/h",
+   "url": "https://www.youtube.com/watch?v=ie0Y6AQml4c",
+   "heat": 3
+  },
+  {
+   "title": "REACCIONANDO AL EVENTO FINAL DE FORTNITE - TheGrefg",
+   "source": "yt",
+   "meta": "TheGrefg - 785.545 vistas",
+   "label": "33.120 vistas/h",
+   "url": "https://www.youtube.com/watch?v=D63B2bgrplI",
+   "heat": 3
+  },
+  {
+   "title": "SPIDER-MAN: BEYOND THE SPIDER-VERSE Tráiler Teaser (2027)",
+   "source": "yt",
+   "meta": "ONE Media Español - 1.124.412 vistas",
+   "label": "24.071 vistas/h",
+   "url": "https://www.youtube.com/watch?v=gY3f6E82aw4",
+   "heat": 2
+  },
+  {
+   "title": "EL TERROR QUE LO CAMBIÓ TODO ☎️ - P.T. [Completo] ft. Andrés",
+   "source": "yt",
+   "meta": "IlloJuan - 432.557 vistas",
+   "label": "16.342 vistas/h",
+   "url": "https://www.youtube.com/watch?v=2_pnDq7ZXxo",
+   "heat": 2
+  },
+  {
    "title": "MORAD - PA MI [VIDEO OFICIAL]",
    "source": "yt",
-   "meta": "M.D. L.R - 444.178 vistas",
-   "label": "7.341 vistas/h",
+   "meta": "M.D. L.R - 507.647 vistas",
+   "label": "7.358 vistas/h",
    "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
    "heat": 1
   },
   {
    "title": "Martin Garrix & Aitana - Not Giving Up On Us (Official Video)",
    "source": "yt",
-   "meta": "Martin Garrix - 584.067 vistas",
-   "label": "12.836 vistas/h",
+   "meta": "Martin Garrix - 654.440 vistas",
+   "label": "12.122 vistas/h",
    "url": "https://www.youtube.com/watch?v=tEFjpcNpQeU",
    "heat": 1
   },
@@ -172,24 +172,24 @@
   {
    "title": "Fortnite Infinito | Tráiler oficial de lanzamiento",
    "source": "yt",
-   "meta": "Fortnite ES - 94.150 vistas",
-   "label": "4.504 vistas/h",
+   "meta": "Fortnite ES - 97.351 vistas",
+   "label": "3.313 vistas/h",
    "url": "https://www.youtube.com/watch?v=L4jlkKECJcQ",
    "heat": 0
   },
   {
    "title": "El amanecer de Vought – Tráiler Oficial | Prime Video",
    "source": "yt",
-   "meta": "Amazon Prime Video España - 12.905 vistas",
-   "label": "990 vistas/h",
+   "meta": "Amazon Prime Video España - 25.163 vistas",
+   "label": "1.169 vistas/h",
    "url": "https://www.youtube.com/watch?v=7QY-hp5q72k",
    "heat": 0
   },
   {
    "title": "Maki, María Artés - MIL Y UNA NOCHES 2 (Vclip Oficial 20Conmigo #4)",
    "source": "yt",
-   "meta": "MAKI & MARÍA ARTÉS by Piter Music Spain - 238.582 vistas",
-   "label": "3.587 vistas/h",
+   "meta": "MAKI & MARÍA ARTÉS by Piter Music Spain - 276.836 vistas",
+   "label": "3.691 vistas/h",
    "url": "https://www.youtube.com/watch?v=OPz64_rO96M",
    "heat": 0
   }
