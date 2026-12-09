@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T03:23:39.829939+00:00",
+ "updated": "2026-12-09T20:09:27.392595+00:00",
  "items": [
   {
-   "title": "Avengers: Doomsday | In Theaters December 18",
+   "title": "Recoge 1 Cuatrillón de Zanahorias...",
    "source": "yt",
-   "meta": "Marvel Entertainment - 6.223.850 vistas",
-   "label": "254.666 vistas/h",
-   "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo",
+   "meta": "Rubius Z - 2.721.964 vistas",
+   "label": "102.574 vistas/h",
+   "url": "https://www.youtube.com/watch?v=g8GJ4Dtogxw",
    "heat": 100
   },
   {
@@ -34,14 +34,6 @@
    "heat": 68
   },
   {
-   "title": "Recoge 1 Cuatrillón de Zanahorias...",
-   "source": "yt",
-   "meta": "Rubius Z - 1.536.235 vistas",
-   "label": "157.189 vistas/h",
-   "url": "https://www.youtube.com/watch?v=g8GJ4Dtogxw",
-   "heat": 62
-  },
-  {
    "title": "Fernando Grande-Marlaska",
    "source": "wk",
    "meta": "10.406 visitas en un día",
@@ -66,6 +58,22 @@
    "heat": 37
   },
   {
+   "title": "Ryan Castro \"Richy\" & SOG - EL TITI (Video Oficial)",
+   "source": "yt",
+   "meta": "Ryan Castro - 1.564.420 vistas",
+   "label": "35.429 vistas/h",
+   "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
+   "heat": 35
+  },
+  {
+   "title": "Los videojuegos te hacen TRAMPAS",
+   "source": "yt",
+   "meta": "BaityBait - 870.015 vistas",
+   "label": "33.253 vistas/h",
+   "url": "https://www.youtube.com/watch?v=lhZ8YyHZpc0",
+   "heat": 32
+  },
+  {
    "title": "Máximo Pradera",
    "source": "wk",
    "meta": "6.525 visitas en un día",
@@ -82,20 +90,20 @@
    "heat": 29
   },
   {
+   "title": "Fortnite en PRIMERA PERSONA es una locura…",
+   "source": "yt",
+   "meta": "TheGrefg - 651.302 vistas",
+   "label": "28.218 vistas/h",
+   "url": "https://www.youtube.com/watch?v=Y3KqiWsvgko",
+   "heat": 28
+  },
+  {
    "title": "Copa Mundial de Fútbol Sub-17",
    "source": "wk",
    "meta": "8.283 visitas en un día",
    "label": "+485 %",
    "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_Sub-17",
    "heat": 23
-  },
-  {
-   "title": "Los videojuegos te hacen TRAMPAS",
-   "source": "yt",
-   "meta": "BaityBait - 532.078 vistas",
-   "label": "56.605 vistas/h",
-   "url": "https://www.youtube.com/watch?v=lhZ8YyHZpc0",
-   "heat": 22
   },
   {
    "title": "Gabriel Milito",
@@ -106,14 +114,6 @@
    "heat": 22
   },
   {
-   "title": "LNMLDM - Hades66 (Official Video)",
-   "source": "yt",
-   "meta": "Hades 66 - 6.135.364 vistas",
-   "label": "48.929 vistas/h",
-   "url": "https://www.youtube.com/watch?v=hdpP_cEts5c",
-   "heat": 19
-  },
-  {
    "title": "Día de las velitas",
    "source": "wk",
    "meta": "14.915 visitas en un día",
@@ -122,12 +122,44 @@
    "heat": 19
   },
   {
-   "title": "Ryan Castro \"Richy\" & SOG - EL TITI (Video Oficial)",
+   "title": "Spider-Man: Más Allá Del Universo | TRÁILER | Exclusivamente en cines 18 de junio.",
    "source": "yt",
-   "meta": "Ryan Castro - 1.167.953 vistas",
-   "label": "42.637 vistas/h",
-   "url": "https://www.youtube.com/watch?v=f7CGykdr44I",
+   "meta": "Sony Pictures España - 1.129.496 vistas",
+   "label": "18.798 vistas/h",
+   "url": "https://www.youtube.com/watch?v=pvaN4JAY9lk",
+   "heat": 18
+  },
+  {
+   "title": "LOS DESAPARECIDOS DE PORT GELLHORN 🕵🏻‍♂️ - Grand Theft Auto VI #9",
+   "source": "yt",
+   "meta": "IlloJuan - 536.054 vistas",
+   "label": "17.926 vistas/h",
+   "url": "https://www.youtube.com/watch?v=CVw3rkHNZ2M",
    "heat": 17
+  },
+  {
+   "title": "este juego te dice si tienes RITMO.",
+   "source": "yt",
+   "meta": "rickyedit - 100.085 vistas",
+   "label": "16.599 vistas/h",
+   "url": "https://www.youtube.com/watch?v=3AaqeLYdBn0",
+   "heat": 16
+  },
+  {
+   "title": "Sonic 4 La película | Tráiler Oficial | Paramount Pictures Spain",
+   "source": "yt",
+   "meta": "Paramount Pictures Spain - 75.939 vistas",
+   "label": "13.334 vistas/h",
+   "url": "https://www.youtube.com/watch?v=P7Owe_upbhU",
+   "heat": 13
+  },
+  {
+   "title": "Godzilla Y Kong: Supernova | Teaser Tráiler Oficial",
+   "source": "yt",
+   "meta": "Warner Bros. Pictures España - 368.680 vistas",
+   "label": "13.580 vistas/h",
+   "url": "https://www.youtube.com/watch?v=jlVb6UqpzVo",
+   "heat": 13
   },
   {
    "title": "Copa Mundial de Fútbol Sub-17 de 2026",
@@ -138,12 +170,12 @@
    "heat": 13
   },
   {
-   "title": "LOS DESAPARECIDOS DE PORT GELLHORN 🕵🏻‍♂️ - Grand Theft Auto VI #9",
+   "title": "Maluma, Grupo Niche - Loco x Volver (Versión Salsa - Official Video)",
    "source": "yt",
-   "meta": "IlloJuan - 338.536 vistas",
-   "label": "25.763 vistas/h",
-   "url": "https://www.youtube.com/watch?v=CVw3rkHNZ2M",
-   "heat": 10
+   "meta": "MalumaVEVO - 562.848 vistas",
+   "label": "12.748 vistas/h",
+   "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+   "heat": 12
   },
   {
    "title": "Romano Floriani Mussolini",
@@ -162,22 +194,6 @@
    "heat": 9
   },
   {
-   "title": "Spider-Man: Más Allá Del Universo | TRÁILER | Exclusivamente en cines 18 de junio.",
-   "source": "yt",
-   "meta": "Sony Pictures España - 874.090 vistas",
-   "label": "20.176 vistas/h",
-   "url": "https://www.youtube.com/watch?v=pvaN4JAY9lk",
-   "heat": 8
-  },
-  {
-   "title": "VACIANDO EL DESIERTO GRANITO a GRANITO",
-   "source": "yt",
-   "meta": "GoDeiK - 655.252 vistas",
-   "label": "20.077 vistas/h",
-   "url": "https://www.youtube.com/watch?v=yUbvBNc-tsQ",
-   "heat": 8
-  },
-  {
    "title": "Ángel Correa",
    "source": "wk",
    "meta": "16.439 visitas en un día",
@@ -186,59 +202,43 @@
    "heat": 7
   },
   {
-   "title": "Maluma, Grupo Niche - Loco x Volver (Versión Salsa - Official Video)",
+   "title": "Cuando No Era Cantante (Remix) - El Bogueto, Anuel AA, Fuerza Regida, Yung Beef",
    "source": "yt",
-   "meta": "MalumaVEVO - 410.134 vistas",
-   "label": "14.976 vistas/h",
-   "url": "https://www.youtube.com/watch?v=_W8164oJJiA",
+   "meta": "SoundOn Brasil - 173.516 vistas",
+   "label": "5.952 vistas/h",
+   "url": "https://www.youtube.com/watch?v=mCkAl42Zgww",
    "heat": 6
   },
   {
    "title": "Harry Potter y la piedra filosofal | Final Trailer | HBO Max",
    "source": "yt",
-   "meta": "HBO Max España - 90.846 vistas",
-   "label": "8.046 vistas/h",
+   "meta": "HBO Max España - 124.512 vistas",
+   "label": "4.438 vistas/h",
    "url": "https://www.youtube.com/watch?v=1_INwOr_gS8",
+   "heat": 4
+  },
+  {
+   "title": "SFDK - Más Náh",
+   "source": "yt",
+   "meta": "SFDKVEVO - 62.334 vistas",
+   "label": "2.947 vistas/h",
+   "url": "https://www.youtube.com/watch?v=IT1ZgaBYzIo",
    "heat": 3
   },
   {
-   "title": "MORAD - PA MI [VIDEO OFICIAL]",
+   "title": "Vengadores: Doomsday | Anuncio: \"Familia de superhéroes\" | 17 de diciembre solo en cines",
    "source": "yt",
-   "meta": "M.D. L.R - 946.414 vistas",
-   "label": "7.608 vistas/h",
-   "url": "https://www.youtube.com/watch?v=55vf7Sq0ZQ8",
+   "meta": "Marvel España - 23.501 vistas",
+   "label": "3.521 vistas/h",
+   "url": "https://www.youtube.com/watch?v=5bTH7YBxVqs",
    "heat": 3
   },
   {
-   "title": "Nicky Jam, Enrique Iglesias - El Perdón (Letra / Lyrics)",
+   "title": "Obed Hernández - Tarde (Official Video)",
    "source": "yt",
-   "meta": "World of Healing - 250.820 vistas",
-   "label": "6.708 vistas/h",
-   "url": "https://www.youtube.com/watch?v=wFL7Rvo7_NE",
-   "heat": 3
-  },
-  {
-   "title": "adivina el tamaño de estos objetos!",
-   "source": "yt",
-   "meta": "rickyedit - 299.168 vistas",
-   "label": "8.000 vistas/h",
-   "url": "https://www.youtube.com/watch?v=l4IbezhOvKw",
-   "heat": 3
-  },
-  {
-   "title": "Godzilla Y Kong: Supernova | Teaser Tráiler Oficial",
-   "source": "yt",
-   "meta": "Warner Bros. Pictures España - 63.917 vistas",
-   "label": "6.154 vistas/h",
-   "url": "https://www.youtube.com/watch?v=jlVb6UqpzVo",
-   "heat": 2
-  },
-  {
-   "title": "Vengadores: Doomsday | Anuncio: \"A mí, mis X-Men\" | 17 de diciembre solo en cines",
-   "source": "yt",
-   "meta": "Marvel España - 29.568 vistas",
-   "label": "1.872 vistas/h",
-   "url": "https://www.youtube.com/watch?v=kCeOq2ihhHU",
+   "meta": "ObedHernandezVEVO - 30.022 vistas",
+   "label": "1.105 vistas/h",
+   "url": "https://www.youtube.com/watch?v=CsDl31YaHZ4",
    "heat": 1
   }
  ]
