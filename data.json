@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T01:13:16.722044+00:00",
+ "updated": "2026-12-24T09:55:36.609596+00:00",
  "items": [
   {
    "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
    "source": "yt",
-   "meta": "Travis Scott - 1.125.108 vistas",
-   "label": "215.565 vistas/h",
+   "meta": "Travis Scott - 2.490.802 vistas",
+   "label": "178.874 vistas/h",
    "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo",
    "heat": 100
   },
@@ -20,18 +20,18 @@
   {
    "title": "Hollow Knight: Silksong - Steelslayer Teaser",
    "source": "yt",
-   "meta": "Team Cherry - 3.947.579 vistas",
-   "label": "197.087 vistas/h",
+   "meta": "Team Cherry - 4.434.421 vistas",
+   "label": "154.320 vistas/h",
    "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY",
-   "heat": 91
+   "heat": 86
   },
   {
    "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
    "source": "yt",
-   "meta": "Hay Day - 2.627.466 vistas",
-   "label": "153.402 vistas/h",
+   "meta": "Hay Day - 3.226.762 vistas",
+   "label": "124.906 vistas/h",
    "url": "https://www.youtube.com/watch?v=gJpOpYnxREI",
-   "heat": 71
+   "heat": 70
   },
   {
    "title": "Marquesado de Casa Fuerte",
@@ -42,14 +42,6 @@
    "heat": 35
   },
   {
-   "title": "INUNDO LA CASA DE LA ABUELA ?! | SOY UN GATO",
-   "source": "yt",
-   "meta": "Iker Unzu - 643.720 vistas",
-   "label": "66.628 vistas/h",
-   "url": "https://www.youtube.com/watch?v=QbCdaiHLypU",
-   "heat": 31
-  },
-  {
    "title": "Colegio de San Ildefonso (Madrid)",
    "source": "wk",
    "meta": "13.552 visitas en un día",
@@ -58,20 +50,28 @@
    "heat": 31
   },
   {
+   "title": "INUNDO LA CASA DE LA ABUELA ?! | SOY UN GATO",
+   "source": "yt",
+   "meta": "Iker Unzu - 981.669 vistas",
+   "label": "53.448 vistas/h",
+   "url": "https://www.youtube.com/watch?v=QbCdaiHLypU",
+   "heat": 30
+  },
+  {
+   "title": "LA ULTIMA ZANAHORIA",
+   "source": "yt",
+   "meta": "Rubius Z - 2.788.793 vistas",
+   "label": "44.978 vistas/h",
+   "url": "https://www.youtube.com/watch?v=vXKzNRPViPs",
+   "heat": 25
+  },
+  {
    "title": "Deva Cassel",
    "source": "wk",
    "meta": "18.453 visitas en un día",
    "label": "+1601 %",
    "url": "https://es.wikipedia.org/wiki/Deva_Cassel",
    "heat": 25
-  },
-  {
-   "title": "LA ULTIMA ZANAHORIA",
-   "source": "yt",
-   "meta": "Rubius Z - 2.651.437 vistas",
-   "label": "49.748 vistas/h",
-   "url": "https://www.youtube.com/watch?v=vXKzNRPViPs",
-   "heat": 23
   },
   {
    "title": "Aranda de Duero",
@@ -114,6 +114,14 @@
    "heat": 15
   },
   {
+   "title": "The Legend of Zelda – Tráiler oficial",
+   "source": "yt",
+   "meta": "Sony Pictures España - 981.241 vistas",
+   "label": "22.497 vistas/h",
+   "url": "https://www.youtube.com/watch?v=l7NTZoXON_w",
+   "heat": 13
+  },
+  {
    "title": "Daniel Tinayre",
    "source": "wk",
    "meta": "6.157 visitas en un día",
@@ -146,14 +154,6 @@
    "heat": 13
   },
   {
-   "title": "The Legend of Zelda – Tráiler oficial",
-   "source": "yt",
-   "meta": "Sony Pictures España - 898.333 vistas",
-   "label": "25.733 vistas/h",
-   "url": "https://www.youtube.com/watch?v=l7NTZoXON_w",
-   "heat": 12
-  },
-  {
    "title": "Ana Milán",
    "source": "wk",
    "meta": "5.455 visitas en un día",
@@ -162,12 +162,20 @@
    "heat": 12
   },
   {
+   "title": "LA PROMESA DEL TERROR EN 2027 📦 - Perceptum [Demo Completa]",
+   "source": "yt",
+   "meta": "IlloJuan - 392.250 vistas",
+   "label": "19.940 vistas/h",
+   "url": "https://www.youtube.com/watch?v=teOx7RkLKf4",
+   "heat": 11
+  },
+  {
    "title": "Maná - En El Muelle de San Blas (Letra)",
    "source": "yt",
-   "meta": "HIDEAWAY - 517.354 vistas",
-   "label": "18.347 vistas/h",
+   "meta": "HIDEAWAY - 690.301 vistas",
+   "label": "18.705 vistas/h",
    "url": "https://www.youtube.com/watch?v=t48WR7l7Wgk",
-   "heat": 9
+   "heat": 10
   },
   {
    "title": "Mirtha Legrand",
@@ -178,67 +186,59 @@
    "heat": 8
   },
   {
-   "title": "Imitadora - Romeo Santos (Letra/Lyrics)",
-   "source": "yt",
-   "meta": "HyperTunes - 750.322 vistas",
-   "label": "15.474 vistas/h",
-   "url": "https://www.youtube.com/watch?v=5_nprS20ihY",
-   "heat": 7
-  },
-  {
-   "title": "AHORA ROBAMOS BANCOS 💶 - Grand Theft Auto VI #13",
-   "source": "yt",
-   "meta": "IlloJuan - 462.656 vistas",
-   "label": "13.232 vistas/h",
-   "url": "https://www.youtube.com/watch?v=QNzJ0tfznNw",
-   "heat": 6
-  },
-  {
    "title": "IlloJuan Reacciona al TRÁILER de la NUEVA PELÍCULA de ZELDA",
    "source": "yt",
-   "meta": "IlloReacts - 233.977 vistas",
-   "label": "7.703 vistas/h",
+   "meta": "IlloReacts - 257.437 vistas",
+   "label": "6.588 vistas/h",
    "url": "https://www.youtube.com/watch?v=jSBl2Ckl9mg",
    "heat": 4
   },
   {
    "title": "NO SOPORTO MÁS a AGUSTIN51...",
    "source": "yt",
-   "meta": "Peereira7 - 285.088 vistas",
-   "label": "8.484 vistas/h",
+   "meta": "Peereira7 - 299.864 vistas",
+   "label": "7.088 vistas/h",
    "url": "https://www.youtube.com/watch?v=jU-FXw5FeGs",
    "heat": 4
   },
   {
    "title": "TODO MENOS FANTASMAS - Tráiler Oficial (Universal Pictures) HD",
    "source": "yt",
-   "meta": "Universal Spain - 67.772 vistas",
-   "label": "5.970 vistas/h",
+   "meta": "Universal Spain - 83.386 vistas",
+   "label": "4.157 vistas/h",
    "url": "https://www.youtube.com/watch?v=RYclT4_jvH8",
-   "heat": 3
+   "heat": 2
   },
   {
    "title": "LOS YAKIS - DONDE MI MAMA I FELICES FIESTAS 💫",
    "source": "yt",
-   "meta": "Los Yakis Oficial - 84.324 vistas",
-   "label": "2.206 vistas/h",
+   "meta": "Los Yakis Oficial - 88.104 vistas",
+   "label": "1.877 vistas/h",
    "url": "https://www.youtube.com/watch?v=oSQ1o-D2ckI",
    "heat": 1
   },
   {
    "title": "THE LEGEND OF ZELDA Tráiler Oficial Español (2027)",
    "source": "yt",
-   "meta": "Trailers In Spanish - 42.842 vistas",
-   "label": "1.237 vistas/h",
+   "meta": "Trailers In Spanish - 50.402 vistas",
+   "label": "1.163 vistas/h",
    "url": "https://www.youtube.com/watch?v=EQ6pupwcTv4",
    "heat": 1
   },
   {
    "title": "Angeliyo El Blanco | Ya No Bailas (Videoclip Oficial)",
    "source": "yt",
-   "meta": "ANGELIYO EL BLANCO - 45.603 vistas",
-   "label": "1.386 vistas/h",
+   "meta": "ANGELIYO EL BLANCO - 47.760 vistas",
+   "label": "1.148 vistas/h",
    "url": "https://www.youtube.com/watch?v=SxAAtuIlnyE",
+   "heat": 1
+  },
+  {
+   "title": "BIIG CYPHER FT MORAD - EVERYBODY (VIDEO OFICIAL)",
+   "source": "yt",
+   "meta": "BIIGCYPHER - 14.454 vistas",
+   "label": "1.119 vistas/h",
+   "url": "https://www.youtube.com/watch?v=SJ_yqXW1stY",
    "heat": 1
   }
  ]
